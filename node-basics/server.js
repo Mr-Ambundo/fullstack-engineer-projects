@@ -1,9 +1,11 @@
 const express = require('express');
 const pool = require('./db');
+const path = require('path');
 const app = express();
 const port = 2500;
 
 app.use(express.json());
+app.use(express.static('public'));
 
 //Read users
 app.get('/users', async(req, res) => {
