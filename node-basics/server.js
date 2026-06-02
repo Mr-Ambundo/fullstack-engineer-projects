@@ -1,16 +1,23 @@
 const express = require('express');
 const pool = require('./db');
 const path = require('path');
+const cors = require('cors')
+
+
 const app = express();
 const port = 2500;
 
+
+app.use(cors({
+    origin: 'http://127.0.0.1:5173' || 'http://localhost:5173'
+}));
 app.use(express.json());
 app.use(express.static('public'));
 
 //Read users
 app.get('/users', async(req, res) => {
     const result = await pool.query(
-        "SELECT * FROM users"
+        "SELECT * FROM users ORDER BY id"
     );
     res.json(result.rows);
 });

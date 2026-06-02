@@ -1,0 +1,105 @@
+.meza{
+    background-color: #1a1a1a;
+    padding: 2rem;
+    color:bisque;
+    border:#616161 solid 1px;
+    border-radius: 5px;
+}
+.meza-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.meza-title{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    flex: 1;
+}
+.meza-refresh-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: transform 0.3s;
+}
+.meza-refresh-btn:hover {
+    transform: rotate(180deg);
+}
+.meza-users-list{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    border:#616161 solid 1px;
+    width: 100%;
+}
+.meza-user-item{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.meza-user-id{
+    display: flex;
+    padding: 10px;
+    border-right: #616161 solid 1px;
+    border: #616161 solid 0.1ch;
+}
+.meza-user-name{
+    display: flex;
+    padding: 10px;
+    width: 100%;
+    border: #616161 solid 0.1ch;
+}
+.meza-edit-input {
+    width: 100%;
+    padding: 8px 10px;
+    background-color: #2a2a2a;
+    border: #4ade80 solid 1px;
+    border-radius: 2px;
+    color: bisque;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+.meza-edit-input:focus {
+    border-color: #60a5fa;
+}
+.meza-add-btn {
+    background: none;
+    border: none;
+    color: #4ade80;
+    cursor: pointer;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+.meza-add-btn:hover {
+    background-color: rgba(74, 222, 128, 0.1);
+}
+.meza-edit-btn, .meza-delete-btn{
+    background: none;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: color 0.2s, background-color 0.2s;
+    border-radius: 2px;
+}
+.meza-edit-btn {
+    color: #60a5fa;
+}
+.meza-edit-btn:hover {
+    background-color: rgba(96, 165, 250, 0.1);
+}
+.meza-delete-btn {
+    color: #f87171;
+}
+.meza-delete-btn:hover {
+    background-color: rgba(248, 113, 113, 0.1);
+}
